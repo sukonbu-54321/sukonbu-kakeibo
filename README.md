@@ -5,7 +5,9 @@
 > [!TIP]
 > **🚀 拡張版「AI Life-OS」のご案内**  
 > 本アプリの家計・目標管理や学習管理をさらに発展させ、**ライフログ・習慣・タスク・家計全体をAIと統合管理できる拡張版として「AI Life-OS」** を開発・提供しています。  
-> 単体の管理だけでなく、日々の生活全体をAIとともに最適化したい方は、ぜひ上位版の **AI Life-OS**（[GitHub プロフィール](https://github.com/sukonbu-54321) 内の関連リポジトリ）もあわせてご覧ください！
+> 単体の管理だけでなく、日々の生活全体をAIとともに最適化したい方は、ぜひ上位版のAI Life-OSもあわせてご覧ください！
+> - 🌐 **Webアプリ**: https://d1ypxbw5rwfpjl.cloudfront.net/
+> - 💻 **GitHubリポジトリ**: https://github.com/sukonbu-54321/AI-Life-os
 
 ---
 
